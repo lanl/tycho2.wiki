@@ -11,4 +11,5 @@
 - Handle big/little endian for meshes
 - Schur and PBJ encompassing collision operator
 - Finish regular grid utility
+- More partitions than MPI ranks for load balancing
 
